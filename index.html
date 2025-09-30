@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI QuizMaster - Dynamic Quiz Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Advanced Animated Background -->
+    <div class="advanced-background">
+        <!-- Animated Grid System -->
+        <div class="cyber-grid">
+            <div class="grid-line vertical"></div>
+            <div class="grid-line horizontal"></div>
+            <div class="grid-node node-1"></div>
+            <div class="grid-node node-2"></div>
+            <div class="grid-node node-3"></div>
+            <div class="grid-node node-4"></div>
+        </div>
+        
+        <!-- Floating Holographic Elements -->
+        <div class="holographic-elements">
+            <div class="hologram hologram-1"></div>
+            <div class="hologram hologram-2"></div>
+            <div class="hologram hologram-3"></div>
+            <div class="hologram hologram-4"></div>
+        </div>
+        
+        <!-- Particle System -->
+        <div class="particle-system">
+            <div class="particle particle-1"></div>
+            <div class="particle particle-2"></div>
+            <div class="particle particle-3"></div>
+            <div class="particle particle-4"></div>
+            <div class="particle particle-5"></div>
+            <div class="particle particle-6"></div>
+            <div class="particle particle-7"></div>
+            <div class="particle particle-8"></div>
+        </div>
+        
+        <!-- Animated Circuit Lines -->
+        <div class="circuit-lines">
+            <div class="circuit-line line-1"></div>
+            <div class="circuit-line line-2"></div>
+            <div class="circuit-line line-3"></div>
+            <div class="circuit-line line-4"></div>
+        </div>
+        
+        <!-- Glowing Orbs -->
+        <div class="glowing-orbs">
+            <div class="orb orb-1"></div>
+            <div class="orb orb-2"></div>
+            <div class="orb orb-3"></div>
+        </div>
+    </div>
+
+    <!-- Main Content Wrapper -->
+    <div class="content-wrapper">
+        <!-- Start Screen -->
+        <div id="start-screen" class="screen active">
+            <div class="cyber-container">
+                <!-- Header Section -->
+                <div class="cyber-header">
+                    <!-- Advanced Animated Robot -->
+                    <div class="advanced-robot-container">
+                        <div class="cyber-robot">
+                            <div class="robot-aura"></div>
+                            <div class="robot-core">
+                                <div class="robot-head">
+                                    <div class="holographic-antenna">
+                                        <div class="antenna-beam"></div>
+                                        <div class="antenna-pulse"></div>
+                                    </div>
+                                    <div class="robot-face">
+                                        <div class="advanced-eyes">
+                                            <div class="cyber-eye left-eye">
+                                                <div class="eye-lens"></div>
+                                                <div class="eye-retina"></div>
+                                                <div class="eye-glow"></div>
+                                                <div class="scan-lines"></div>
+                                            </div>
+                                            <div class="cyber-eye right-eye">
+                                                <div class="eye-lens"></div>
+                                                <div class="eye-retina"></div>
+                                                <div class="eye-glow"></div>
+                                                <div class="scan-lines"></div>
+                                            </div>
+                                        </div>
+                                        <div class="expression-display">
+                                            <div class="expression-line"></div>
+                                            <div class="expression-dots">
+                                                <div class="dot"></div>
+                                                <div class="dot"></div>
+                                                <div class="dot"></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="head-armor">
+                                        <div class="armor-plate plate-1"></div>
+                                        <div class="armor-plate plate-2"></div>
+                                        <div class="armor-plate plate-3"></div>
+                                    </div>
+                                </div>
+                                <div class="robot-torso">
+                                    <div class="torso-panel">
+                                        <div class="main-display">
+                                            <div class="display-content">
+                                                <div class="ai-text">AI</div>
+                                                <div class="processing-dots">
+                                                    <span></span>
+                                                    <span></span>
+                                                    <span></span>
+                                                </div>
+                                            </div>
+                                            <div class="display-glow"></div>
+                                            <div class="matrix-fall"></div>
+                                        </div>
+                                        <div class="control-interface">
+                                            <div class="interface-panel">
+                                                <div class="control-node node-1"></div>
+                                                <div class="control-node node-2"></div>
+                                                <div class="control-node node-3"></div>
+                                                <div class="control-node node-4"></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="torso-details">
+                                        <div class="detail-strip"></div>
+                                        <div class="vent-system">
+                                            <div class="vent"></div>
+                                            <div class="vent"></div>
+                                            <div class="vent"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="robot-base">
+                                    <div class="base-platform">
+                                        <div class="thruster thruster-1">
+                                            <div class="thruster-glow"></div>
+                                        </div>
+                                        <div class="thruster thruster-2">
+                                            <div class="thruster-glow"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="energy-field"></div>
+                        </div>
+                    </div>
+                    
+                    <!-- Main Title -->
+                    <div class="cyber-title">
+                        <h1 class="main-title">
+                            <span class="title-glitch" data-text="AI QUIZMASTER">AI QUIZMASTER</span>
+                        </h1>
+                        <div class="title-subtitle">
+                            <span class="subtitle-text">DYNAMIC QUIZ GENERATOR</span>
+                            <div class="subtitle-line"></div>
+                            <span class="powered-by">POWERED BY ARTIFICIAL INTELLIGENCE</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Quiz Configuration -->
+                <div class="cyber-configuration">
+                    <!-- Topic Selection -->
+                    <div class="config-panel">
+                        <div class="panel-header">
+                            <div class="header-icon">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <h3 class="panel-title">CHOOSE YOUR TOPIC</h3>
+                            <div class="header-glow"></div>
+                        </div>
+                        
+                        <div class="panel-content">
+                            <div class="topic-interface">
+                                <div class="popular-topics-section">
+                                    <h4 class="section-title">
+                                        <i class="fas fa-bolt"></i>
+                                        POPULAR TOPICS
+                                    </h4>
+                                    <div class="topics-grid" id="popular-topics">
+                                        <!-- Topics will be loaded dynamically -->
+                                    </div>
+                                </div>
+                                
+                                <!-- Fixed Custom Topic Input Section -->
+                                <div class="custom-topic-section">
+                                    <h4 class="section-title">
+                                        <i class="fas fa-terminal"></i>
+                                        CUSTOM TOPIC INPUT
+                                    </h4>
+                                    <div class="cyber-input-group">
+                                        <div class="input-wrapper">
+                                            <i class="fas fa-microchip input-icon"></i>
+                                            <input type="text" id="custom-topic" 
+                                                   placeholder="ENTER ANY TOPIC (E.G., QUANTUM COMPUTING, ANCIENT HISTORY)"
+                                                   class="cyber-input">
+                                            <div class="input-glow"></div>
+                                        </div>
+                                        <button id="search-topic" class="cyber-button search-btn">
+                                            <i class="fas fa-bolt"></i>
+                                            <span>GENERATE</span>
+                                            <div class="button-glow"></div>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quiz Settings -->
+                    <div class="config-panel">
+                        <div class="panel-header">
+                            <div class="header-icon">
+                                <i class="fas fa-sliders-h"></i>
+                            </div>
+                            <h3 class="panel-title">QUIZ SETTINGS</h3>
+                            <div class="header-glow"></div>
+                        </div>
+                        
+                        <div class="panel-content">
+                            <div class="settings-interface">
+                                <div class="cyber-setting-item">
+                                    <label for="difficulty" class="setting-label">
+                                        <i class="fas fa-chart-line"></i>
+                                        DIFFICULTY LEVEL
+                                    </label>
+                                    <div class="cyber-select-wrapper">
+                                        <select id="difficulty" class="cyber-select">
+                                            <option value="easy">EASY - BASIC CONCEPTS</option>
+                                            <option value="medium" selected>MEDIUM - INTERMEDIATE</option>
+                                            <option value="hard">HARD - ADVANCED CHALLENGES</option>
+                                        </select>
+                                        <div class="select-arrow">
+                                            <i class="fas fa-chevron-down"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="cyber-setting-item">
+                                    <label for="question-count" class="setting-label">
+                                        <i class="fas fa-list-ol"></i>
+                                        NUMBER OF QUESTIONS
+                                    </label>
+                                    <div class="cyber-select-wrapper">
+                                        <select id="question-count" class="cyber-select">
+                                            <option value="3">3 QUESTIONS</option>
+                                            <option value="5" selected>5 QUESTIONS</option>
+                                            <option value="10">10 QUESTIONS</option>
+                                            <option value="15">15 QUESTIONS</option>
+                                        </select>
+                                        <div class="select-arrow">
+                                            <i class="fas fa-chevron-down"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Generate Button -->
+                    <button id="generate-quiz" class="cyber-generate-btn">
+                        <div class="btn-content">
+                            <i class="fas fa-robot"></i>
+                            <span>INITIATE QUIZ GENERATION</span>
+                            <div class="btn-pulse"></div>
+                        </div>
+                        <div class="btn-glow-effect"></div>
+                    </button>
+                    
+                    <!-- Loading State -->
+                    <div class="cyber-loading" id="generating-loading" style="display: none;">
+                        <div class="loading-core">
+                            <div class="loading-spinner">
+                                <div class="spinner-ring"></div>
+                                <div class="spinner-dot"></div>
+                            </div>
+                            <div class="loading-text">
+                                <span>AI IS GENERATING YOUR QUIZ QUESTIONS</span>
+                                <div class="loading-dots">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Footer -->
+                <div class="cyber-footer">
+                    <div class="footer-content">
+                        <div class="creator-info">
+                            <div class="creator-avatar">
+                                <i class="fas fa-user-astronaut"></i>
+                            </div>
+                            <div class="creator-details">
+                                <p class="made-by">
+                                    <span>CRAFTED WITH</span>
+                                    <i class="fas fa-heart"></i>
+                                    <span>BY <strong>KUMAR HARSH</strong></span>
+                                </p>
+                                <div class="contact-grid">
+                                    <a href="mailto:kh949118@gmail.com" class="contact-link">
+                                        <i class="fas fa-envelope"></i>
+                                        <span>KH949118@GMAIL.COM</span>
+                                    </a>
+                                    <a href="tel:+919279157296" class="contact-link">
+                                        <i class="fas fa-phone"></i>
+                                        <span>+91-9279157296</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div id="quiz-screen" class="screen">
+            <div class="cyber-container">
+                <div class="quiz-interface">
+                    <!-- Quiz Header -->
+                    <div class="quiz-header-panel">
+                        <div class="quiz-meta-info">
+                            <div class="meta-item">
+                                <span class="meta-label">ACTIVE TOPIC</span>
+                                <span class="cyber-badge topic-badge" id="current-topic">LOADING...</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">DIFFICULTY</span>
+                                <span class="cyber-badge difficulty-badge" id="current-difficulty">MEDIUM</span>
+                            </div>
+                        </div>
+                        <div class="quiz-control-panel">
+                            <div class="timer-display">
+                                <div class="timer-icon">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div class="timer-content">
+                                    <span id="timer">10:00</span>
+                                    <div class="timer-progress-bar">
+                                        <div class="timer-progress-fill"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="progress-display">
+                                <div class="progress-info">
+                                    <span id="progress-text">QUESTION 1 OF 5</span>
+                                    <span class="progress-percent">0%</span>
+                                </div>
+                                <div class="cyber-progress-bar">
+                                    <div class="progress-fill" id="progress-fill"></div>
+                                    <div class="progress-ticks"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Question Container -->
+                    <div class="question-interface">
+                        <div class="question-card">
+                            <div class="question-header">
+                                <span class="question-number">QUESTION <span id="current-question-num">1</span></span>
+                                <div class="question-points">
+                                    <i class="fas fa-star"></i>
+                                    <span>1 POINT</span>
+                                </div>
+                            </div>
+                            <h2 id="question-text" class="cyber-question">QUESTION WILL APPEAR HERE</h2>
+                            
+                            <div class="options-interface" id="options-container">
+                                <!-- Options will be dynamically inserted here -->
+                            </div>
+
+                            <div class="navigation-interface">
+                                <button id="prev-btn" class="cyber-nav-btn prev-btn">
+                                    <i class="fas fa-arrow-left"></i>
+                                    <span>PREVIOUS</span>
+                                </button>
+                                <div class="nav-indicator">
+                                    <span id="nav-indicator-text">QUESTION 1 OF 5</span>
+                                </div>
+                                <button id="next-btn" class="cyber-nav-btn next-btn">
+                                    <span>NEXT</span>
+                                    <i class="fas fa-arrow-right"></i>
+                                </button>
+                                <button id="submit-btn" class="cyber-submit-btn" style="display: none;">
+                                    <i class="fas fa-paper-plane"></i>
+                                    <span>SUBMIT QUIZ</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Footer -->
+                <div class="cyber-footer">
+                    <div class="footer-content">
+                        <div class="creator-info">
+                            <div class="creator-avatar">
+                                <i class="fas fa-user-astronaut"></i>
+                            </div>
+                            <div class="creator-details">
+                                <p class="made-by">
+                                    <span>CRAFTED WITH</span>
+                                    <i class="fas fa-heart"></i>
+                                    <span>BY <strong>KUMAR HARSH</strong></span>
+                                </p>
+                                <div class="contact-grid">
+                                    <a href="mailto:kh949118@gmail.com" class="contact-link">
+                                        <i class="fas fa-envelope"></i>
+                                        <span>KH949118@GMAIL.COM</span>
+                                    </a>
+                                    <a href="tel:+919279157296" class="contact-link">
+                                        <i class="fas fa-phone"></i>
+                                        <span>+91-9279157296</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Results Screen -->
+        <div id="results-screen" class="screen">
+            <div class="cyber-container">
+                <div class="results-interface">
+                    <!-- Results Header -->
+                    <div class="results-header-panel">
+                        <div class="results-title">
+                            <div class="trophy-display">
+                                <i class="fas fa-trophy"></i>
+                            </div>
+                            <h1 class="cyber-results-title">QUIZ RESULTS</h1>
+                        </div>
+                        <div class="results-meta-info">
+                            <div class="meta-item">
+                                <span class="meta-label">TOPIC</span>
+                                <span class="cyber-badge topic-badge" id="results-topic">TOPIC</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">DIFFICULTY</span>
+                                <span class="cyber-badge difficulty-badge" id="results-difficulty">MEDIUM</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Score Display -->
+                    <div class="score-display-panel">
+                        <div class="cyber-score-display">
+                            <div class="score-visualization">
+                                <div class="cyber-score-circle">
+                                    <div class="circle-background"></div>
+                                    <svg width="240" height="240" class="score-svg">
+                                        <circle cx="120" cy="120" r="105" stroke="#1a1a1a" stroke-width="8" fill="none"></circle>
+                                        <circle id="score-circle" cx="120" cy="120" r="105" stroke="#00ff88" stroke-width="8" 
+                                                fill="none" stroke-dasharray="660" stroke-dashoffset="660" transform="rotate(-90 120 120)"></circle>
+                                    </svg>
+                                    <div class="score-text-content">
+                                        <span id="score-percent" class="score-percentage">0%</span>
+                                        <small class="score-label">SCORE</small>
+                                    </div>
+                                    <div class="score-glow-effect"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="score-details-panel">
+                                <h3 id="score-message" class="score-message">EXCELLENT PERFORMANCE!</h3>
+                                <p class="score-summary">
+                                    YOU SCORED <span id="final-score" class="highlight-score">0</span> 
+                                    OUT OF <span id="total-questions" class="highlight-total">5</span> QUESTIONS
+                                </p>
+                                <div class="score-stats-grid">
+                                    <div class="stat-item">
+                                        <span class="stat-value" id="correct-answers">0</span>
+                                        <span class="stat-label">CORRECT</span>
+                                    </div>
+                                    <div class="stat-item">
+                                        <span class="stat-value" id="incorrect-answers">0</span>
+                                        <span class="stat-label">INCORRECT</span>
+                                    </div>
+                                    <div class="stat-item">
+                                        <span class="stat-value" id="time-taken">10:00</span>
+                                        <span class="stat-label">TIME</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Results Details -->
+                    <div class="results-details-panel" id="results-details">
+                        <!-- Results will be dynamically inserted here -->
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="action-interface">
+                        <button id="restart-btn" class="cyber-action-btn primary-action">
+                            <i class="fas fa-redo"></i>
+                            <span>CREATE NEW QUIZ</span>
+                        </button>
+                        <button id="review-btn" class="cyber-action-btn secondary-action">
+                            <i class="fas fa-chart-bar"></i>
+                            <span>REVIEW ANSWERS</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Footer -->
+                <div class="cyber-footer">
+                    <div class="footer-content">
+                        <div class="creator-info">
+                            <div class="creator-avatar">
+                                <i class="fas fa-user-astronaut"></i>
+                            </div>
+                            <div class="creator-details">
+                                <p class="made-by">
+                                    <span>CRAFTED WITH</span>
+                                    <i class="fas fa-heart"></i>
+                                    <span>BY <strong>KUMAR HARSH</strong></span>
+                                </p>
+                                <div class="contact-grid">
+                                    <a href="mailto:kh949118@gmail.com" class="contact-link">
+                                        <i class="fas fa-envelope"></i>
+                                        <span>KH949118@GMAIL.COM</span>
+                                    </a>
+                                    <a href="tel:+919279157296" class="contact-link">
+                                        <i class="fas fa-phone"></i>
+                                        <span>+91-9279157296</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Audio Elements -->
+    <audio id="hover-sound" preload="auto">
+        <source src="data:audio/wav;base64,UklGRigAAABXQVZFZm10IBAAAAABAAEARKwAAIhYAQACABAAZGF0YQQAAAAAAA==" type="audio/wav">
+    </audio>
+    
+    <audio id="click-sound" preload="auto">
+        <source src="data:audio/wav;base64,UklGRigAAABXQVZFZm10IBAAAAABAAEARKwAAIhYAQACABAAZGF0YQQAAAAAAA==" type="audio/wav">
+    </audio>
+
+    <!-- Confetti Container -->
+    <div id="confetti-container"></div>
+
+    <!-- Loading Overlay -->
+    <div id="global-loading" class="global-loading" style="display: none;">
+        <div class="loading-animation">
+            <div class="loading-orb"></div>
+            <div class="loading-text">INITIALIZING AI QUIZMASTER</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
