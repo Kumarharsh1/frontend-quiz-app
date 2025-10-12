@@ -11,6 +11,9 @@ class AIQuizApp {
         this.currentDifficulty = 'medium';
         this.startTime = null;
         
+        // Set the backend API URL
+        this.API_BASE_URL = 'https://quiz-qpwug8fwx-kumar-harshs-projects-1633cd03.vercel.app';
+        
         this.initializeEventListeners();
         this.loadTopics();
         this.initializeAudio();
@@ -83,7 +86,7 @@ class AIQuizApp {
 
     async loadTopics() {
         try {
-            const response = await fetch('http://localhost:5000/api/topics');
+            const response = await fetch(`${this.API_BASE_URL}/api/topics`);
             const data = await response.json();
             
             if (data.success) {
@@ -177,7 +180,7 @@ class AIQuizApp {
         loading.style.display = 'block';
 
         try {
-            const response = await fetch('http://localhost:5000/api/generate-quiz', {
+            const response = await fetch(`${this.API_BASE_URL}/api/generate-quiz`, {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',
@@ -401,7 +404,7 @@ class AIQuizApp {
         clearInterval(this.timer);
         
         try {
-            const response = await fetch('http://localhost:5000/api/submit-quiz', {
+            const response = await fetch(`${this.API_BASE_URL}/api/submit-quiz`, {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',
@@ -765,11 +768,11 @@ class AIQuizApp {
 
     async checkAPIHealth() {
         try {
-            const response = await fetch('http://localhost:5000/api/health');
+            const response = await fetch(`${this.API_BASE_URL}/api/health`);
             const data = await response.json();
             
             if (data.api_available) {
-                console.log("✅ Groq API is available");
+                console.log("✅ Gemini API is available");
                 this.showNotification('AI QUIZ GENERATOR IS READY!', 'success');
             } else {
                 console.log("⚠️ Using fallback question mode");
@@ -794,7 +797,6 @@ additionalStyles.textContent = `
         display: flex;
         align-items: center;
         gap: 10px;
-        font-weight: 600;
     }
     
     .cyber-confirmation-modal .modal-icon {
