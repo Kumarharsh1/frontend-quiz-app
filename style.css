@@ -641,7 +641,7 @@ body {
     left: 0;
     right: 0;
     bottom: 0;
-    background: linear-gradient(45deg, transparent 30%, rgba(0, 255, 136, 0.1) 50%, transparent 70%);
+    background: linear-gradient(45deg, transparent, rgba(0, 255, 136, 0.1) 50%, transparent 70%);
     animation: displayScan 3s linear infinite;
 }
 
@@ -1078,6 +1078,14 @@ body {
     color: var(--primary-color);
 }
 
+/* Topics Grid */
+.topics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
 .cyber-topic-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
@@ -1096,6 +1104,9 @@ body {
     position: relative;
     overflow: hidden;
     text-align: center;
+    border: none;
+    font-family: inherit;
+    font-size: inherit;
 }
 
 .topic-btn::before {
@@ -2593,4 +2604,9 @@ body {
 
 ::-webkit-scrollbar-thumb:hover {
     background: var(--secondary-color);
+}
+
+/* Ensure all buttons have proper cursor */
+button {
+    cursor: pointer;
 }
