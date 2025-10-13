@@ -11,8 +11,8 @@ class AIQuizApp {
         this.currentDifficulty = 'medium';
         this.startTime = null;
         
-        // Set the backend API URL
-        this.API_BASE_URL = 'https://quiz-qpwug8fwx-kumar-harshs-projects-1633cd03.vercel.app';
+    
+this.API_BASE_URL = process.env.REACT_APP_API_URL || 'https://quiz-qpwug8fwx-kumar-harshs-projects-1633cd03.vercel.app';
         
         this.initializeEventListeners();
         this.loadTopics();
